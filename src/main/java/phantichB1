@@ -1,0 +1,6 @@
+Phần 1 –
+
+2 lỗi:
+
+LessThan → sai vì phải là <= → dùng LessThanEqual
+Thiếu stockQuantity > 0 → trả về cả sản phẩm hết hàng
